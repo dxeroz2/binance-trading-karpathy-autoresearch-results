@@ -1,4 +1,4 @@
-# Binance Trading AutoResearch Results
+# Binance Trading Results - Generated via Karpathy AutoResearch Method
 
 This repository contains the results of an automated research process applied to 4 years of Binance trading data.
 
